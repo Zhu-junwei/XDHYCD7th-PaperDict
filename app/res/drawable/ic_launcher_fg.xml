@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Editorial minimalist open book & seal mark -->
+    <!-- Outer thin rectangular paper frame (like classical Chinese book title slip 题签) -->
+    <path
+        android:fillColor="#FDFBF7"
+        android:strokeColor="#2A2622"
+        android:strokeWidth="1.6"
+        android:pathData="M37,24 L73,24 L73,84 L37,84 Z" />
+    <!-- Inner double hairline frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C8BFA8"
+        android:strokeWidth="0.9"
+        android:pathData="M40.5,27.5 L69.5,27.5 L69.5,80.5 L40.5,80.5 Z" />
+    <!-- Minimalist stylized character strokes for 典 (Dian - Dictionary) in crisp geometric ink -->
+    <!-- Top box of 典 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1F1D1A"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="square"
+        android:pathData="M46,40 L64,40 L64,56 L46,56 Z" />
+    <!-- Inner vertical bars of 典 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1F1D1A"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M52,35 L52,56 M58,35 L58,56" />
+    <!-- Inner horizontal bar of 典 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1F1D1A"
+        android:strokeWidth="2.0"
+        android:pathData="M46,48 L64,48" />
+    <!-- Long base stroke of 典 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1F1D1A"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M43,56 L67,56" />
+    <!-- Two bottom legs of 典 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1F1D1A"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M50,60 L45,66 M60,60 L65,66" />
+    <!-- Vermilion seal stamp (印章) at lower right -->
+    <path
+        android:fillColor="#9E2A2B"
+        android:pathData="M57,70 L66,70 L66,77 L57,77 Z" />
+    <path
+        android:fillColor="#FDFBF7"
+        android:pathData="M59.5,72.2 L63.5,72.2 L63.5,74.8 L59.5,74.8 Z" />
+</vector>

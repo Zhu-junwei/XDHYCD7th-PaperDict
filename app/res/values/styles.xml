@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F8F5EE</item>
+        <item name="android:statusBarColor">#F8F5EE</item>
+        <item name="android:navigationBarColor">#FDFBF7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorPrimary">#9E2A2B</item>
+        <item name="android:colorPrimaryDark">#7F2021</item>
+        <item name="android:colorAccent">#9E2A2B</item>
+        <item name="android:textColorPrimary">#1F1D1A</item>
+        <item name="android:textColorSecondary">#6A645B</item>
+        <item name="android:textColorHighlight">#339E2A2B</item>
+        <item name="android:windowAnimationStyle">@style/PaperWindowAnim</item>
+    </style>
+
+    <style name="PaperWindowAnim" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@android:anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@android:anim/fade_out</item>
+    </style>
+</resources>

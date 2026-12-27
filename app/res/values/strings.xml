@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">现代汉语词典</string>
+    <string name="app_subtitle">第7版 · 现代极简纸书</string>
+    <string name="search_hint">查字词、拼音或 *人 模糊查…</string>
+    <string name="tab_search">检索</string>
+    <string name="tab_index">翻阅</string>
+    <string name="tab_desk">藏书</string>
+    <string name="loading_db">正在装帧词典卷册…</string>
+</resources>

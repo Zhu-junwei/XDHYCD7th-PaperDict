@@ -1,0 +1,25 @@
+# Build outputs
+build/
+dist/
+
+# Keystores & secrets (NEVER commit)
+*.jks
+*.keystore
+*.p12
+
+# Downloaded upstream dictionary datasets (fetch via tools/fetch_sources.sh)
+source_data/
+source_supplement/
+
+# Generated dictionary DB & assets (generated via tools/build_db.py)
+app/assets/xdhycd7.db
+app/assets/xdhycd7.db.gz
+app/assets/frontmatter.json
+
+# OS / IDE / Python cache
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.gradle/
+local.properties
